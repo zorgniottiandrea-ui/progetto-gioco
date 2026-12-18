@@ -123,29 +123,9 @@ namespace progetto_gioco.Properties {
         /// <summary>
         ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Gemini_Generated_Image_90dfa4c9151c65d9 {
+        internal static System.Drawing.Bitmap Gemini_Generated_Image_9fc3a39d03bbc939 {
             get {
-                object obj = ResourceManager.GetObject("Gemini_Generated_Image_90dfa4c9151c65d9", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap Gemini_Generated_Image_f3183da91d70255c {
-            get {
-                object obj = ResourceManager.GetObject("Gemini_Generated_Image_f3183da91d70255c", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Cerca una risorsa localizzata di tipo System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap gioco_da_tavolo_scale_e_serpenti_in_legno_bj788_bigjigs {
-            get {
-                object obj = ResourceManager.GetObject("gioco-da-tavolo-scale-e-serpenti-in-legno-bj788-bigjigs", resourceCulture);
+                object obj = ResourceManager.GetObject("Gemini_Generated_Image_9fc3a39d03bbc939", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

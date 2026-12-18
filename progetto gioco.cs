@@ -75,9 +75,9 @@ namespace progetto_gioco
             }
         }
 
-        private void btn_4_Click(object sender, EventArgs e)
-        {
-            pct_4.Image = Resources.;
-        }
+       
+       
+
+       
     }
 }
